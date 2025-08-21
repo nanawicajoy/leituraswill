@@ -1,0 +1,17 @@
+[
+  {
+    "titulo": "Livro 1",
+    "capa": "https://picsum.photos/200/300?random=1",
+    "avaliacao": 4
+  },
+  {
+    "titulo": "Livro 2",
+    "capa": "https://picsum.photos/200/300?random=2",
+    "avaliacao": 5
+  },
+  {
+    "titulo": "Livro 3",
+    "capa": "https://picsum.photos/200/300?random=3",
+    "avaliacao": 3
+  }
+]
